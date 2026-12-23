@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">TaskFlow to-do app preview</title>
+  <rect width="800" height="600" fill="#14130f"/>
+  <rect x="180" y="60" width="440" height="480" rx="18" fill="#fbf8f0" stroke="#ff4d00" stroke-width="3"/>
+  <text x="216" y="126" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="30" font-weight="700" fill="#14130f">TaskFlow</text>
+  <text x="216" y="152" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="2" fill="#57534a">TODAY &#183; 3 OF 5 DONE</text>
+  <!-- progress -->
+  <rect x="216" y="172" width="368" height="8" rx="4" fill="#e5dfd1"/>
+  <rect x="216" y="172" width="220" height="8" rx="4" fill="#ff4d00"/>
+  <!-- task rows -->
+  <g font-family="'Inter','Segoe UI',sans-serif" font-size="15" fill="#14130f">
+    <rect x="216" y="204" width="368" height="56" rx="10" fill="#fff" stroke="#14130f" stroke-width="1.5"/>
+    <rect x="232" y="222" width="20" height="20" rx="5" fill="#ff4d00"/>
+    <path d="M237 232 l4 4 l7 -9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="266" y="238" text-decoration="line-through" fill="#8b857a">Wire up the contact form</text>
+
+    <rect x="216" y="272" width="368" height="56" rx="10" fill="#fff" stroke="#14130f" stroke-width="1.5"/>
+    <rect x="232" y="290" width="20" height="20" rx="5" fill="none" stroke="#14130f" stroke-width="1.5"/>
+    <text x="266" y="306">Review CSS grid layout</text>
+
+    <rect x="216" y="340" width="368" height="56" rx="10" fill="#fff" stroke="#14130f" stroke-width="1.5"/>
+    <rect x="232" y="358" width="20" height="20" rx="5" fill="none" stroke="#14130f" stroke-width="1.5"/>
+    <text x="266" y="374">Write the Week 3 report</text>
+
+    <rect x="216" y="408" width="368" height="56" rx="10" fill="#14130f"/>
+    <rect x="232" y="426" width="20" height="20" rx="5" fill="#ff4d00"/>
+    <path d="M237 436 l4 4 l7 -9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="266" y="442" fill="#f4efe4">Publish the portfolio</text>
+  </g>
+  <rect x="216" y="486" width="368" height="34" rx="17" fill="#ff4d00"/>
+  <text x="356" y="508" font-family="'Inter','Segoe UI',sans-serif" font-size="14" fill="#fff8f0">+ Add task</text>
+</svg>

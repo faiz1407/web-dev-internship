@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Aurora landing page preview</title>
+  <rect width="800" height="600" fill="#fbf8f0"/>
+  <rect x="40" y="36" width="720" height="528" rx="14" fill="#f4efe4" stroke="#14130f" stroke-width="3"/>
+  <!-- browser bar -->
+  <rect x="40" y="36" width="720" height="44" rx="14" fill="#14130f"/>
+  <rect x="40" y="66" width="720" height="14" fill="#14130f"/>
+  <circle cx="70" cy="58" r="6" fill="#ff4d00"/>
+  <circle cx="92" cy="58" r="6" fill="#f4efe4" opacity="0.5"/>
+  <circle cx="114" cy="58" r="6" fill="#f4efe4" opacity="0.5"/>
+  <rect x="140" y="50" width="240" height="16" rx="8" fill="#f4efe4" opacity="0.18"/>
+  <!-- nav -->
+  <text x="76" y="120" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#14130f">aurora<tspan fill="#ff4d00">.</tspan></text>
+  <g fill="#57534a" font-family="'Inter','Segoe UI',sans-serif" font-size="13">
+    <text x="480" y="120">Product</text>
+    <text x="556" y="120">Pricing</text>
+    <text x="626" y="120">About</text>
+  </g>
+  <rect x="676" y="104" width="56" height="24" rx="12" fill="#14130f"/>
+  <!-- hero -->
+  <text x="76" y="216" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="52" font-weight="700" letter-spacing="-2" fill="#14130f">Design at the</text>
+  <text x="76" y="274" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="52" font-weight="700" letter-spacing="-2" fill="#ff4d00">speed of light.</text>
+  <g fill="#57534a" font-family="'Inter','Segoe UI',sans-serif" font-size="14">
+    <text x="76" y="308">A design system for teams that ship fast.</text>
+    <text x="76" y="328">Components, tokens and docs in one place.</text>
+  </g>
+  <rect x="76" y="352" width="140" height="40" rx="20" fill="#ff4d00"/>
+  <text x="106" y="377" font-family="'Inter','Segoe UI',sans-serif" font-size="14" fill="#fff8f0">Get started</text>
+  <rect x="230" y="352" width="120" height="40" rx="20" fill="none" stroke="#14130f" stroke-width="2"/>
+  <text x="252" y="377" font-family="'Inter','Segoe UI',sans-serif" font-size="14" fill="#14130f">Live demo</text>
+  <!-- cards -->
+  <g>
+    <rect x="76" y="428" width="200" height="104" rx="10" fill="#fff" stroke="#14130f" stroke-width="2"/>
+    <circle cx="104" cy="458" r="10" fill="#ff4d00"/>
+    <rect x="92" y="480" width="120" height="8" rx="4" fill="#14130f" opacity="0.8"/>
+    <rect x="92" y="496" width="150" height="6" rx="3" fill="#57534a" opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="300" y="428" width="200" height="104" rx="10" fill="#fff" stroke="#14130f" stroke-width="2"/>
+    <circle cx="328" cy="458" r="10" fill="#14130f"/>
+    <rect x="316" y="480" width="120" height="8" rx="4" fill="#14130f" opacity="0.8"/>
+    <rect x="316" y="496" width="150" height="6" rx="3" fill="#57534a" opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="524" y="428" width="200" height="104" rx="10" fill="#14130f"/>
+    <circle cx="552" cy="458" r="10" fill="#f4efe4"/>
+    <rect x="540" y="480" width="120" height="8" rx="4" fill="#f4efe4" opacity="0.9"/>
+    <rect x="540" y="496" width="150" height="6" rx="3" fill="#f4efe4" opacity="0.5"/>
+  </g>
+</svg>

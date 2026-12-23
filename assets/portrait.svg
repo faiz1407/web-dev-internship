@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">FP monogram portrait</title>
+  <rect width="400" height="400" fill="#ff4d00"/>
+  <circle cx="330" cy="70" r="90" fill="#14130f" opacity="0.12"/>
+  <circle cx="60" cy="350" r="120" fill="#f4efe4" opacity="0.18"/>
+  <g fill="#f4efe4">
+    <circle cx="330" cy="330" r="6"/>
+    <circle cx="356" cy="330" r="6"/>
+    <circle cx="330" cy="356" r="6"/>
+    <circle cx="356" cy="356" r="6"/>
+  </g>
+  <text x="52" y="272" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="180" font-weight="700" letter-spacing="-10" fill="#f4efe4">FP</text>
+  <text x="54" y="330" font-family="'JetBrains Mono',Consolas,monospace" font-size="19" letter-spacing="4" fill="#f4efe4">FRONT-END DEV</text>
+  <rect x="52" y="352" width="132" height="3" fill="#f4efe4"/>
+</svg>

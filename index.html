@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Faizan Parihar, front-end developer building clean, fast and accessible interfaces for the web." />
+  <title>Faizan Parihar | Front-end Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Faizan Parihar, back to top">FP<span class="logo__dot">.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <span class="theme-toggle__icon" aria-hidden="true">&#9789;</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="eyebrow">Portfolio &middot; 2026 &middot; India</p>
+      <h1 class="hero__title">Faizan<br />Parihar<span class="hero__dot">.</span></h1>
+      <p class="hero__tagline">Front-end developer building clean, fast and accessible interfaces for the web.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#projects">See my work</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to the about section">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        Scroll
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>HTML</span><span class="marquee__sep">&bull;</span>
+        <span>CSS</span><span class="marquee__sep">&bull;</span>
+        <span>JavaScript</span><span class="marquee__sep">&bull;</span>
+        <span>Responsive design</span><span class="marquee__sep">&bull;</span>
+        <span>Accessibility</span><span class="marquee__sep">&bull;</span>
+        <span>Git &amp; GitHub</span><span class="marquee__sep">&bull;</span>
+        <span>HTML</span><span class="marquee__sep">&bull;</span>
+        <span>CSS</span><span class="marquee__sep">&bull;</span>
+        <span>JavaScript</span><span class="marquee__sep">&bull;</span>
+        <span>Responsive design</span><span class="marquee__sep">&bull;</span>
+        <span>Accessibility</span><span class="marquee__sep">&bull;</span>
+        <span>Git &amp; GitHub</span><span class="marquee__sep">&bull;</span>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="section__index">01</p>
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about">
+        <figure class="about__portrait">
+          <img src="assets/portrait.svg" alt="Monogram portrait of Faizan Parihar on an orange background" width="400" height="400" />
+          <figcaption>Faizan Parihar &mdash; Front-end developer</figcaption>
+        </figure>
+        <div class="about__body">
+          <p class="lead">I turn ideas into pages that feel effortless to use.</p>
+          <p>
+            I&rsquo;m a web development intern who enjoys the small details: a layout that
+            holds together on any screen, text that reads well, and interactions that
+            respond instantly. I work with semantic HTML, modern CSS and vanilla
+            JavaScript, and I care about writing code that other people can read.
+          </p>
+          <dl class="facts">
+            <div class="facts__item">
+              <dt>Based in</dt>
+              <dd>India</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Focus</dt>
+              <dd>Front-end development</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Currently</dt>
+              <dd>Web Development Internship</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section__head">
+        <p class="section__index">02</p>
+        <h2 class="section__title">Skills</h2>
+      </div>
+      <ul class="skills-list">
+        <li class="skills-list__item"><span class="skills-list__num">01</span>HTML5 &amp; semantics</li>
+        <li class="skills-list__item"><span class="skills-list__num">02</span>CSS3, Flexbox &amp; Grid</li>
+        <li class="skills-list__item"><span class="skills-list__num">03</span>JavaScript (ES6+)</li>
+        <li class="skills-list__item"><span class="skills-list__num">04</span>Responsive design</li>
+        <li class="skills-list__item"><span class="skills-list__num">05</span>Git &amp; GitHub</li>
+        <li class="skills-list__item"><span class="skills-list__num">06</span>Web accessibility</li>
+      </ul>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__head">
+        <p class="section__index">03</p>
+        <h2 class="section__title">Projects</h2>
+      </div>
+      <div class="projects">
+        <article class="project-card">
+          <a class="project-card__media" href="#projects" aria-label="View the Aurora landing page project">
+            <img src="assets/project-aurora.svg" alt="Aurora landing page preview: a gradient hero with a headline and two buttons" />
+          </a>
+          <div class="project-card__body">
+            <p class="project-card__meta">HTML &middot; CSS</p>
+            <h3>Aurora Landing Page</h3>
+            <p>A product landing page with a responsive hero, feature grid and pricing section.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <a class="project-card__media" href="#projects" aria-label="View the TaskFlow to-do app project">
+            <img src="assets/project-taskflow.svg" alt="TaskFlow app preview: a to-do list with checkboxes and a progress bar" />
+          </a>
+          <div class="project-card__body">
+            <p class="project-card__meta">HTML &middot; CSS &middot; JavaScript</p>
+            <h3>TaskFlow</h3>
+            <p>A to-do app with add, complete and filter actions, saved in the browser with localStorage.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <a class="project-card__media" href="#projects" aria-label="View the WeatherNow dashboard project">
+            <img src="assets/project-weather.svg" alt="WeatherNow dashboard preview: a temperature readout and a five-day forecast row" />
+          </a>
+          <div class="project-card__body">
+            <p class="project-card__meta">JavaScript &middot; API</p>
+            <h3>WeatherNow</h3>
+            <p>A weather dashboard that fetches live conditions and a five-day forecast from a public API.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="section__head">
+        <p class="section__index">04</p>
+        <h2 class="section__title">Contact</h2>
+      </div>
+      <div class="contact">
+        <div class="contact__intro">
+          <p class="lead">Let&rsquo;s build something together.</p>
+          <p>Have a project, a question or an internship opportunity? Send me a message and I&rsquo;ll reply as soon as I can.</p>
+          <a class="contact__email" href="mailto:faizanparihar2005@gmail.com">faizanparihar2005@gmail.com</a>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </div>
+          <button class="btn btn--solid" type="submit">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__cta">
+      <p class="eyebrow">Available for work</p>
+      <a class="site-footer__mail" href="mailto:faizanparihar2005@gmail.com">Say hello &nearr;</a>
+    </div>
+    <div class="site-footer__bottom">
+      <p>&copy; 2026 Faizan Parihar</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <span aria-hidden="true">&uarr;</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
